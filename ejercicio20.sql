@@ -1,4 +1,4 @@
--- Ejercicio 20 (Solo CASE): Evaluacion final del deber (notas del 6 al 10) 
+-- Ejercicio 20 (Solo CASE): Evaluacion final del deber (notas del 7 al 10) 
 
 DO $$
 DECLARE
