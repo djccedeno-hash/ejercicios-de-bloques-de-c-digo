@@ -1,10 +1,14 @@
--- Ejercicio uno: Números pares del 1 al 20 (FOR e IF)
+-- Ejercicio 1 (Solo IF): Verificar si un numero es positivo, negativo o cero
 
 DO $$
+DECLARE
+    numero INT := -8;
 BEGIN
-    FOR i IN 1..20 LOOP
-        IF i % 2 = 0 THEN
-            RAISE NOTICE 'Número par: %', i;
-        END IF;
-    END LOOP;
+    IF numero > 0 THEN
+        RAISE NOTICE 'El numero % es positivo', numero;
+    ELSIF numero < 0 THEN
+        RAISE NOTICE 'El numero % es negativo', numero;
+    ELSE
+        RAISE NOTICE 'El numero es cero';
+    END IF;
 END $$;
